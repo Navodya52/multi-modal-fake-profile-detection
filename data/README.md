@@ -1,0 +1,5 @@
+# Data documentation and private access
+
+No row-level data, face images, conversations or predictions are bundled. `class_distributions.csv` contains counts only; the 710-row balanced conversation subset overlaps training and must not be added as independent data. `schemas/` describes parsed records, not original CSV serialization; it contains field names and types only. Feature order is explicit. Metadata identifier column names are not actual record identifiers.
+
+See ../docs/datasets_and_methodology.md for sources, class meanings, group splitting and limitations; ../docs/reproducibility/reproduction.md for order/access. Original frozen split byte hashes remain private/recorded in selected artifact metadata and the private registry. Obtain data/model access directly from the researcher through an approved private channel; no public Drive link or automatic download is supplied. Provenance, image collection rights and supervisor review remain unresolved. Do not publish private records or fit new vectorizers on validation/test text.

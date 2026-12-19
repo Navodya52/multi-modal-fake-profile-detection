@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "T09A feature row; field order retained in ordered_feature_names",
+  "properties": {
+    "conversation_id": {
+      "type": "string"
+    },
+    "message_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "avg_message_length_chars": {
+      "type": "number",
+      "minimum": 0
+    },
+    "word_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "character_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "question_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "exclamation_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "url_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "romantic_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_romantic": {
+      "type": "number",
+      "minimum": 0
+    },
+    "financial_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_financial": {
+      "type": "number",
+      "minimum": 0
+    },
+    "investment_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_investment": {
+      "type": "number",
+      "minimum": 0
+    },
+    "off_platform_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_off_platform": {
+      "type": "number",
+      "minimum": 0
+    },
+    "urgency_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_urgency": {
+      "type": "number",
+      "minimum": 0
+    },
+    "trust_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_trust": {
+      "type": "number",
+      "minimum": 0
+    },
+    "verification_count": {
+      "type": "number",
+      "minimum": 0
+    },
+    "has_verification": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "conversation_id",
+    "message_count",
+    "avg_message_length_chars",
+    "word_count",
+    "character_count",
+    "question_count",
+    "exclamation_count",
+    "url_count",
+    "romantic_count",
+    "has_romantic",
+    "financial_count",
+    "has_financial",
+    "investment_count",
+    "has_investment",
+    "off_platform_count",
+    "has_off_platform",
+    "urgency_count",
+    "has_urgency",
+    "trust_count",
+    "has_trust",
+    "verification_count",
+    "has_verification"
+  ],
+  "ordered_feature_names": [
+    "message_count",
+    "avg_message_length_chars",
+    "word_count",
+    "character_count",
+    "question_count",
+    "exclamation_count",
+    "url_count",
+    "romantic_count",
+    "has_romantic",
+    "financial_count",
+    "has_financial",
+    "investment_count",
+    "has_investment",
+    "off_platform_count",
+    "has_off_platform",
+    "urgency_count",
+    "has_urgency",
+    "trust_count",
+    "has_trust",
+    "verification_count",
+    "has_verification"
+  ]
+}

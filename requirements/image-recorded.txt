@@ -1,0 +1,6 @@
+# RECORDED, NOT INSTALLED/TESTED HERE. Not a complete or solved environment lock.
+tensorflow==2.21.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib  # version unknown

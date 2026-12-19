@@ -1,0 +1,103 @@
+{
+  "python": "3.12.0",
+  "libraries": [
+    {
+      "module": "pytest",
+      "distribution": "pytest",
+      "installed": true,
+      "local_version": "9.2.0",
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "numpy",
+      "distribution": "numpy",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "pandas",
+      "distribution": "pandas",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "sklearn",
+      "distribution": "scikit-learn",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "matplotlib",
+      "distribution": "matplotlib",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "tensorflow",
+      "distribution": "tensorflow",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "torch",
+      "distribution": "torch",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "transformers",
+      "distribution": "transformers",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "joblib",
+      "distribution": "joblib",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "datasets",
+      "distribution": "datasets",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "cv2",
+      "distribution": "opencv-python",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "PIL",
+      "distribution": "Pillow",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "scipy",
+      "distribution": "scipy",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    },
+    {
+      "module": "accelerate",
+      "distribution": "accelerate",
+      "installed": false,
+      "local_version": null,
+      "test_status": "availability only; see actual test report"
+    }
+  ]
+}

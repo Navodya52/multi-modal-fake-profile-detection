@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "threshold": 0.5,
+  "image_input_size": [
+    224,
+    224,
+    3
+  ],
+  "dataset_counts": {
+    "image": [
+      1429,
+      306,
+      306
+    ],
+    "synthetic_conversation": [
+      856,
+      173,
+      171
+    ],
+    "sms": [
+      3666,
+      727,
+      734
+    ]
+  },
+  "supervisor_approval_recorded": false,
+  "image_augmentation_runtime_review": "pending",
+  "T14": "selected-conversation explanation not established; pending",
+  "T15": "pending",
+  "T16": "pending",
+  "multimodal_fusion": "pending; no validated paired-case experiment"
+}

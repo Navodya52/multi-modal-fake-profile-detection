@@ -1,0 +1,175 @@
+{
+  "testsummary": {
+    "tests": 58,
+    "passed": 56,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0,
+    "fixtures": "invented inline examples and temporary toy artifacts only; no reserved observations"
+  },
+  "source_provenance_checks": [
+    {
+      "module": "src/preprocessing/conversation.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/preprocessing/split_validation.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/preprocessing/image.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/preprocessing/image.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/evaluation/classification.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/evaluation/validation.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/training/conversation.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/training/image_ablations.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/training/sms_reference.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/explainability/text.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/explainability/image.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/training/image_baselines.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 3
+    },
+    {
+      "module": "src/training/image_baselines.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/research/conversation/conversation_robustness.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/research/image/image_tasks.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 3
+    },
+    {
+      "module": "src/research/image/task05c_automated_analysis.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    },
+    {
+      "module": "src/research/conversation/parsing_and_metrics.py",
+      "source_notebook_hash": true,
+      "source_cell_hashes": true,
+      "referenced_cells": 1
+    }
+  ],
+  "aggregate_svg_reproduction": [
+    {
+      "path": "results/figures/generator_holdout_macro_f1.svg",
+      "reproduced_sha256": "327e3f474f448529d6528ec62ee05ec8d45bb0a4118970c97afb68066398cf05",
+      "matches_saved": true
+    },
+    {
+      "path": "results/figures/conversation_validation_macro_f1.svg",
+      "reproduced_sha256": "f0103ca933de4a2bbefc075723791b69ac50971a7e4a490bee70ebfb7023174f",
+      "matches_saved": true
+    },
+    {
+      "path": "results/figures/image_validation_macro_f1.svg",
+      "reproduced_sha256": "91d77b9177ae9acccb7a266521cde34a2af1cd29cba1e8f8d577666e1d327363",
+      "matches_saved": true
+    }
+  ],
+  "before_files": 50,
+  "before_bytes": 788453,
+  "existing_paths_removed": [],
+  "existing_documentation_changed": [
+    ".gitignore",
+    "data/README.md",
+    "docs/PUBLICATION_REVIEW.md",
+    "models/README.md",
+    "notebooks/README.md",
+    "README.md",
+    "src/README.md",
+    "tests/README.md"
+  ],
+  "preserved_existing_file_hashes": 42,
+  "private_workspace": "read only; no Phase 3 writes",
+  "not_run": [
+    "dependency installation",
+    "training",
+    "model deserialization",
+    "reserved-test inference",
+    "Git initialization",
+    "commit",
+    "push"
+  ],
+  "limitations": [
+    "Optional ML libraries absent; framework numerical checks skipped",
+    "Actual uploaded SMS reviewed-fixed trainer unavailable",
+    "Image augmentation inference behavior unresolved",
+    "Historical manifest absolute filepath environment requires restoration or separately validated adapter",
+    "Supervisor review, source rights and full environment lock outstanding",
+    "T14 selected-conversation explanation, T15/T16 and paired-case fusion pending"
+  ],
+  "repository_gate": {
+    "passed": true,
+    "counts": {
+      "files": 113,
+      "python_syntax": 26,
+      "notebooks": 23,
+      "reviewed_pngs": 4,
+      "svg_figures": 3
+    },
+    "failures": [],
+    "scope": "technical local checks, not publication-rights clearance or exhaustive semantic privacy proof"
+  }
+}

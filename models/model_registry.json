@@ -1,0 +1,98 @@
+{
+  "image": {
+    "model": "ResNet50 lighting",
+    "weights": "../Fake_Profile_Detection_FYP/04_Trained_Models/Image/Experiment_Runs/07/20261210_054911_614800/resnet_lighting/head.keras",
+    "sha256": "0ed546391e6102788662dc36924b927263bf1d83ab4fec116ddc3c29962a884d",
+    "config": "../Fake_Profile_Detection_FYP/04_Trained_Models/Image/Experiment_Runs/07/20261210_054911_614800/resnet_lighting/config.json",
+    "threshold": 0.5,
+    "class_mapping": {
+      "0": "Real",
+      "1": "Fake"
+    },
+    "preprocessing": "Resize 224x224, three channels, ResNet50 preprocess_input; exact serialized augmentation behavior requires review",
+    "source_reference": "03_Source_Code/image/image_tasks.py",
+    "runtime_status": "pending augmentation behavior review; no inference executed",
+    "evidence_status": "saved artifact metadata; model not loaded in handoff",
+    "recorded_test_metrics": "results/image/selected_reserved_test_metrics.json",
+    "selected": true,
+    "recorded_training_parameters": {
+      "input": [
+        224,
+        224,
+        3
+      ],
+      "task": "07",
+      "variant": "resnet_lighting",
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "head_max_epochs": 25,
+      "early_stop_patience": 5,
+      "monitor": "val_loss",
+      "seed": 42,
+      "backbone_training": false
+    }
+  },
+  "conversation": {
+    "model": "TF-IDF + Logistic Regression/full",
+    "weights": "../Fake_Profile_Detection_FYP/04_Trained_Models/Conversation/conversation_runs/tfidf/full/model.joblib",
+    "sha256": "af5a28f5be60e181bb6eecb0c9413703d6d4b988e37183ac00f1de851e620b54",
+    "selection": "../Fake_Profile_Detection_FYP/05_Experimental_Results/Conversation/conversation_finalization_v1/selection.json",
+    "threshold": 0.5,
+    "class_mapping": {
+      "0": "Genuine",
+      "1": "Romance_Scam"
+    },
+    "preprocessing": "TF-IDF fitted vectorizer and Logistic Regression are stored together in the pipeline; exact fitted internals not deserialized",
+    "source_reference": "03_Source_Code/conversation/conversation_tasks.py",
+    "runtime_status": "trusted pinned runtime and validation parity pending",
+    "evidence_status": "saved artifact metadata; model not loaded in handoff",
+    "recorded_test_metrics": "results/conversation/selected_reserved_test_metrics.json",
+    "selected": true,
+    "recorded_training_parameters": {
+      "tfidf_ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "logistic_max_iter": 2000,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  "sms": {
+    "model": "DistilBERT (separate SMS benchmark)",
+    "model_files": [
+      {
+        "path": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/model/config.json",
+        "sha256": "f3492aa4fd3e4a27af7e852eeddd24b8a3b304afd8ab3019d06a1785f9fd9abd"
+      },
+      {
+        "path": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/model/model.safetensors",
+        "sha256": "bf19caa57ae7f35a659c1a2ede7ac863d11f50f59e148a833fd7db1d9764d29c"
+      },
+      {
+        "path": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/model/tokenizer.json",
+        "sha256": "cb374d6bc042c22455946f4e09a89d29882a199fdaf8fb25be00dc8b8857a448"
+      },
+      {
+        "path": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/model/tokenizer_config.json",
+        "sha256": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+      },
+      {
+        "path": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/model/training_args.bin",
+        "sha256": "5dbaba29ca406b04665250d7e1e7450a27051c1c6c3c7146b0441d8159706690"
+      }
+    ],
+    "threshold": 0.5,
+    "class_mapping": {
+      "0": "ham",
+      "1": "spam"
+    },
+    "runtime_status": "benchmark artifact only; no model loaded",
+    "evidence_status": "saved artifact metadata; model not loaded in handoff",
+    "recorded_test_metrics": "results/sms/distilbert_reserved_test_metrics.json",
+    "selected": true,
+    "reproduction_gap": "External reviewed-fixed trainer unavailable; notebook training reference is not certified identical to selected run."
+  }
+}

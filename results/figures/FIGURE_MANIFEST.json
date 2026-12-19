@@ -1,0 +1,58 @@
+[
+  {
+    "path": "results/figures/image_reserved_test_confusion.png",
+    "sha256": "85161330c059cee9746d200efd88cb2044d7427b4e4acef89561cd545441d295",
+    "source": "../Fake_Profile_Detection_FYP/05_Experimental_Results/Image/finalization_v1/10_test/confusion.png",
+    "source_sha256": "85161330c059cee9746d200efd88cb2044d7427b4e4acef89561cd545441d295",
+    "transformation": "exact copy of reviewed aggregate chart; no rerun",
+    "privacy_review": "axis labels/counts/loss curves only; no subject images, paths or records"
+  },
+  {
+    "path": "results/figures/conversation_reserved_test_confusion.png",
+    "sha256": "03db9755743b026316d79aba57a71c7caa0e9c699a493081787c9713a9359685",
+    "source": "../Fake_Profile_Detection_FYP/05_Experimental_Results/Conversation/conversation_finalization_v1/test_results/confusion_matrix.png",
+    "source_sha256": "03db9755743b026316d79aba57a71c7caa0e9c699a493081787c9713a9359685",
+    "transformation": "exact copy of reviewed aggregate chart; no rerun",
+    "privacy_review": "axis labels/counts/loss curves only; no subject images, paths or records"
+  },
+  {
+    "path": "results/figures/sms_distilbert_reserved_test_confusion.png",
+    "sha256": "fd80389111125a95f915de07ff0861848fcd2fc9b6aaf3c183599ead3cbf525f",
+    "source": "../Fake_Profile_Detection_FYP/05_Experimental_Results/SMS/finalization_v1/T06_test/DistilBERT/confusion.png",
+    "source_sha256": "fd80389111125a95f915de07ff0861848fcd2fc9b6aaf3c183599ead3cbf525f",
+    "transformation": "exact copy of reviewed aggregate chart; no rerun",
+    "privacy_review": "axis labels/counts/loss curves only; no subject images, paths or records"
+  },
+  {
+    "path": "results/figures/image_selected_head_loss.png",
+    "sha256": "3271f7b0a48f8b75a76d7f016b8e0f1f03e890ecc1380f9e1940773725ba50fc",
+    "source": "../Fake_Profile_Detection_FYP/04_Trained_Models/Image/Experiment_Runs/07/20261210_054911_614800/resnet_lighting/head_loss.png",
+    "source_sha256": "3271f7b0a48f8b75a76d7f016b8e0f1f03e890ecc1380f9e1940773725ba50fc",
+    "transformation": "exact copy of reviewed aggregate chart; no rerun",
+    "privacy_review": "axis labels/counts/loss curves only; no subject images, paths or records"
+  },
+  {
+    "path": "results/figures/generator_holdout_macro_f1.svg",
+    "sha256": "327e3f474f448529d6528ec62ee05ec8d45bb0a4118970c97afb68066398cf05",
+    "source": "results/conversation/robustness/T11A_leave_one_generator_out.json",
+    "source_sha256": "67f4d6265e0c061e1ab88d45961ffd838d5fa817a408029cd9e4392fc91c42c5",
+    "transformation": "stdlib SVG rendering of existing saved aggregate values; no refit, inference or new metric",
+    "privacy_review": "provider/model categories and numeric aggregates only"
+  },
+  {
+    "path": "results/figures/conversation_validation_macro_f1.svg",
+    "sha256": "f0103ca933de4a2bbefc075723791b69ac50971a7e4a490bee70ebfb7023174f",
+    "source": "results/conversation/validation_comparison.json",
+    "source_sha256": "65d29f82300363ad23d62a06719564b3649f4dc4cb4bdd3b48a5d710e70d9d23",
+    "transformation": "stdlib SVG rendering of existing saved aggregate values; no refit, inference or new metric",
+    "privacy_review": "provider/model categories and numeric aggregates only"
+  },
+  {
+    "path": "results/figures/image_validation_macro_f1.svg",
+    "sha256": "91d77b9177ae9acccb7a266521cde34a2af1cd29cba1e8f8d577666e1d327363",
+    "source": "results/image/validation_comparison.json",
+    "source_sha256": "2fb41db141dd9c8ff793880fa57a23838f21286eeec98fdbc5275eafd9dfdb2d",
+    "transformation": "stdlib SVG rendering of existing saved aggregate values; no refit, inference or new metric",
+    "privacy_review": "provider/model categories and numeric aggregates only"
+  }
+]

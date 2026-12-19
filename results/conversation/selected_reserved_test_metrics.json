@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.9941520467836257,
+  "macro_f1": 0.9941488451668092,
+  "scam_recall": 1.0,
+  "roc_auc": 0.9995894909688013,
+  "average_precision": 0.9996036115377707,
+  "confusion": [
+    [
+      83,
+      1
+    ],
+    [
+      0,
+      87
+    ]
+  ],
+  "selection_sha": "0c39881366b6743f0d93bcf26aca9007b0e7a0d5dc9eeb3614f898f3a82ffdc6",
+  "manifest_sha": "03819ac60d181f98a140ec613af437b3afa30b3ae6fc6cb31f2e613dcc34ff39",
+  "model": "tfidf",
+  "variant": "full",
+  "test_rows": 171,
+  "threshold": 0.5,
+  "scope": "held-out synthetic conversation test, not real-world or multimodal validation"
+}

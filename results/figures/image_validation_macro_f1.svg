@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-family="sans-serif" font-size="19">Image validation comparison — selected by validation macro-F1</text>
+<text x="20" y="83" font-family="sans-serif" font-size="13">resnet_lighting</text>
+<rect x="330" y="65" width="368.602" height="25" fill="#28708e"/>
+<text x="708.602" y="83" font-family="sans-serif" font-size="13">0.6826</text>
+<text x="20" y="125" font-family="sans-serif" font-size="13">resnet_baseline</text>
+<rect x="330" y="107" width="361.610" height="25" fill="#28708e"/>
+<text x="701.610" y="125" font-family="sans-serif" font-size="13">0.6696</text>
+<text x="20" y="167" font-family="sans-serif" font-size="13">equal_ensemble</text>
+<rect x="330" y="149" width="358.691" height="25" fill="#28708e"/>
+<text x="698.691" y="167" font-family="sans-serif" font-size="13">0.6642</text>
+<text x="20" y="209" font-family="sans-serif" font-size="13">cnn_lighting</text>
+<rect x="330" y="191" width="355.136" height="25" fill="#28708e"/>
+<text x="695.136" y="209" font-family="sans-serif" font-size="13">0.6577</text>
+<text x="20" y="251" font-family="sans-serif" font-size="13">resnet_combined</text>
+<rect x="330" y="233" width="347.029" height="25" fill="#28708e"/>
+<text x="687.029" y="251" font-family="sans-serif" font-size="13">0.6426</text>
+<text x="20" y="293" font-family="sans-serif" font-size="13">resnet_finetune</text>
+<rect x="330" y="275" width="346.098" height="25" fill="#28708e"/>
+<text x="686.098" y="293" font-family="sans-serif" font-size="13">0.6409</text>
+<text x="20" y="335" font-family="sans-serif" font-size="13">cnn_baseline</text>
+<rect x="330" y="317" width="342.277" height="25" fill="#28708e"/>
+<text x="682.277" y="335" font-family="sans-serif" font-size="13">0.6338</text>
+<text x="20" y="377" font-family="sans-serif" font-size="13">cnn_resolution</text>
+<rect x="330" y="359" width="328.199" height="25" fill="#28708e"/>
+<text x="668.199" y="377" font-family="sans-serif" font-size="13">0.6078</text>
+<text x="20" y="419" font-family="sans-serif" font-size="13">cnn_combined</text>
+<rect x="330" y="401" width="191.047" height="25" fill="#28708e"/>
+<text x="531.047" y="419" font-family="sans-serif" font-size="13">0.3538</text>
+<text x="20" y="461" font-family="sans-serif" font-size="13">cnn_regularized</text>
+<rect x="330" y="443" width="186.923" height="25" fill="#28708e"/>
+<text x="526.923" y="461" font-family="sans-serif" font-size="13">0.3462</text>
+<text x="330" y="535" font-family="sans-serif" font-size="12">Macro-F1; axis range 0–1; saved development aggregates</text>
+<text x="20" y="562" font-family="sans-serif" font-size="11">results/image/validation_comparison.json</text>
+</svg>

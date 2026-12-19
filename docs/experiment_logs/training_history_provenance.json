@@ -1,0 +1,18 @@
+[
+  {
+    "path": "results/training_curves/image_selected_head_history.csv",
+    "sha256": "a5b2f4739ff8ffacea6200648edbb1c343dcd9170226d88445a8f8221554b8c4",
+    "source": "../Fake_Profile_Detection_FYP/04_Trained_Models/Image/Experiment_Runs/07/20261210_054911_614800/resnet_lighting/head_history.csv",
+    "source_sha256": "a5b2f4739ff8ffacea6200648edbb1c343dcd9170226d88445a8f8221554b8c4",
+    "rows": 25,
+    "kind": "original numeric epoch/step training logs; no new run"
+  },
+  {
+    "path": "results/training_curves/sms_distilbert_history.csv",
+    "sha256": "197d630e899b6748fcd96d2559d74f616523ef3d4c31c6f260aca4915e44e6de",
+    "source": "../Fake_Profile_Detection_FYP/04_Trained_Models/SMS/03_model_results/T03/20261212_165535_988216/history.csv",
+    "source_sha256": "197d630e899b6748fcd96d2559d74f616523ef3d4c31c6f260aca4915e44e6de",
+    "rows": 6,
+    "kind": "original numeric epoch/step training logs; no new run"
+  }
+]

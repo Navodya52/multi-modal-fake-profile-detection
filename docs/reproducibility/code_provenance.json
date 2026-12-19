@@ -1,0 +1,347 @@
+[
+  {
+    "repository_path": "src/preprocessing/conversation.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "normalized_source_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "SCRIPTS[conversation_tasks.py]: norm, parse, features"
+        ]
+      }
+    ],
+    "transformations": "Parser/normalizer literal; features detached from pandas I/O; np.mean of nonempty character lengths becomes sum/len; same 21 fields/regexes/order. No freeze or private review IDs copied.",
+    "destination_sha256": "8b22217c4bb26043cf6a38be30f98be4be7f00e3b7db4adf6091a862fb1ef914"
+  },
+  {
+    "repository_path": "src/preprocessing/split_validation.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "normalized_source_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "conversation_tasks.py: freeze; conversation_robustness.py: load_inputs"
+        ]
+      }
+    ],
+    "transformations": "Dataframe set assertions translated to row-dictionary utilities. No new splitting method. ID/group keys configurable; record values never logged.",
+    "destination_sha256": "ec83fabba37f532c22da2c06a86022699f054a6b8f013e82457553400ba716e1"
+  },
+  {
+    "repository_path": "src/preprocessing/image.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/02_03_image_cnn_sanity_and_baseline__ebc24f98.ipynb",
+    "source_notebook_sha256": "ebc24f9835f87df7b180bc0df3c66dd42f0e656305c49b94062e94e1ceab4823",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 0,
+        "cell_sha256": "c2d2739a638da3ee03a8e9fb8a23b8bbcf9f28a0460152d1b8eed487b8a4b5ef",
+        "normalized_source_sha256": "c2d2739a638da3ee03a8e9fb8a23b8bbcf9f28a0460152d1b8eed487b8a4b5ef",
+        "symbols": [
+          "dataset",
+          "cnn",
+          "compile_model"
+        ]
+      }
+    ],
+    "transformations": "Functions retained with lazy TensorFlow imports; SEED=42, batch default 32, CNN filters 32/64/128, regularization and resize unchanged. pixels originates additionally from Image_Finalization cell 4.",
+    "destination_sha256": "92428474e935077f6e7cd2db4976f557b3e86b6bb07229a932a9e958a05a6599"
+  },
+  {
+    "repository_path": "src/preprocessing/image.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/T09_T11_Image_Finalization_Executed.ipynb",
+    "source_notebook_sha256": "3fa3317293a85a6cdd5457b38eb0195cd971d374fb1588f5ad5e763b6d8adf38",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 4,
+        "cell_sha256": "ecdb3994081058ef510a5a4ed6299f5c92638d3d08ea4a1cd064465049794f15",
+        "normalized_source_sha256": "ecdb3994081058ef510a5a4ed6299f5c92638d3d08ea4a1cd064465049794f15",
+        "symbols": [
+          "pixels"
+        ]
+      }
+    ],
+    "transformations": "Removed framework global and made TensorFlow import local; 224x224, channels=3 unchanged.",
+    "destination_sha256": "92428474e935077f6e7cd2db4976f557b3e86b6bb07229a932a9e958a05a6599"
+  },
+  {
+    "repository_path": "src/evaluation/classification.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "normalized_source_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "conversation_tasks.py: metrics"
+        ]
+      }
+    ],
+    "transformations": "Original sklearn routine nested behind lazy imports; accepts list probabilities via np.asarray. Fixed threshold 0.5 unchanged. No reserved data used.",
+    "destination_sha256": "096cfa126b540f832aed8b70f9553ae3a15588325da0cdfd2bc433bf31135328"
+  },
+  {
+    "repository_path": "src/evaluation/validation.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 79,
+        "cell_sha256": "ea05374a67c710490706490550064d3edd71a90774e5a7a629f354be9cee0012",
+        "normalized_source_sha256": "ea05374a67c710490706490550064d3edd71a90774e5a7a629f354be9cee0012",
+        "symbols": [
+          "report: p>=.5 and confusion_matrix(labels=[0,1])"
+        ]
+      }
+    ],
+    "transformations": "New dependency-free integrity helpers mirror threshold/count semantics, with explicit finite/range/alignment validation. They are not new research experiments.",
+    "destination_sha256": "228a60b30938f11cfb931f85a4eaaa59480e815c32795fbb05422a6805f8a269"
+  },
+  {
+    "repository_path": "src/training/conversation.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "normalized_source_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "conversation_tasks.py: verify, metrics, run, train_transformer"
+        ]
+      }
+    ],
+    "transformations": "Literal functions nested behind explicit call; OUT/RUNS configurable, one destination expression rebased; private freeze/review IDs and __main__ removed. Original full/balanced training, hyperparameters, skip/partial-run guards and validation-only policy retained.",
+    "destination_sha256": "3de53b065f04e7a2d307b7b0d5a2b06bcd361650f759d919b7675367b58cd739"
+  },
+  {
+    "repository_path": "src/training/image_ablations.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/06_08_image_ablations_and_ensemble__8938dde7.ipynb",
+    "source_notebook_sha256": "8938dde7f0324e8574c615812bc5d6927080f97ab63e70b49cabe5c31a270e9e",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 1,
+        "cell_sha256": "ffabb2e2657cf46ed291455ae81fd134249112f9458bfda220d620d31260081a",
+        "normalized_source_sha256": "ffabb2e2657cf46ed291455ae81fd134249112f9458bfda220d620d31260081a",
+        "symbols": [
+          "image_tasks.py: sha, save_eval, main"
+        ]
+      }
+    ],
+    "transformations": "Functions literal; imports deferred into callable; path args explicit; no notebook setup or automatic main. Task 06/07 batch=16, seed 42, augmentations, epoch limits and task 08 ensemble unchanged.",
+    "destination_sha256": "c9826e2a77b5fd894493da12cd3417be5cdf73c922398770637ef5892454e1f8"
+  },
+  {
+    "repository_path": "src/training/sms_reference.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 13,
+        "cell_sha256": "2ac0ffce01d30397c1888624b44cb6dac17c9f27cf82cc843b338a14e73870a9",
+        "normalized_source_sha256": "2ac0ffce01d30397c1888624b44cb6dac17c9f27cf82cc843b338a14e73870a9",
+        "symbols": [
+          "sha",
+          "train"
+        ]
+      }
+    ],
+    "transformations": "Historical reference with explicit args and lazy imports. NOT certified identical to the externally uploaded text_tasks_sms_reviewed_fixed.py used by SMS notebook; that original script is missing. No claim of full SMS run reproducibility.",
+    "destination_sha256": "8ab5ac75af71c166476bf70803b8113f757d61fb1255f58c8bc1431291e98d48"
+  },
+  {
+    "repository_path": "src/explainability/text.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 7,
+        "cell_sha256": "fb9c5fceec699975286ca3c9cbd0aa9cf02ffb794ee9b10b8be8efc384c88d10",
+        "normalized_source_sha256": "fb9c5fceec699975286ca3c9cbd0aa9cf02ffb794ee9b10b8be8efc384c88d10",
+        "symbols": [
+          "T05 sections 5,10: feature coefficients, words[:40], removal variants, score differences"
+        ]
+      }
+    ],
+    "transformations": "Detached pure functions; ascending coefficient sort keeps equal-value ties in input order (historical pandas tie order unspecified). Original 40-word/full-baseline asymmetry retained and documented. No case text/IDs or loaded models.",
+    "destination_sha256": "2368d6db8fd430dbb6f6ecf9920b7045a5e6a15662c377e7b6e7f80a4ac3aeda"
+  },
+  {
+    "repository_path": "src/explainability/image.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/T09_T11_Image_Finalization_Executed.ipynb",
+    "source_notebook_sha256": "3fa3317293a85a6cdd5457b38eb0195cd971d374fb1588f5ad5e763b6d8adf38",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 4,
+        "cell_sha256": "ecdb3994081058ef510a5a4ed6299f5c92638d3d08ea4a1cd064465049794f15",
+        "normalized_source_sha256": "ecdb3994081058ef510a5a4ed6299f5c92638d3d08ea4a1cd064465049794f15",
+        "symbols": [
+          "gradcam: backbone/head reconstruction, tape gradient, spatial pooling, relu/normalization/resize"
+        ]
+      }
+    ],
+    "transformations": "Inner per-example computation extracted. Loaded model, resized image batch, predicted class and original probability supplied by caller. Preserves <.001 reconstruction assertion; no path/model loading or face export. Augmentation assumption unresolved, so no runtime correctness claim.",
+    "destination_sha256": "80f8419708d3a33fc91a792ea6f06c4f49d932b90051f73b8c8a4ae0934dbe4a"
+  },
+  {
+    "repository_path": "src/training/image_baselines.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/02_03_image_cnn_sanity_and_baseline__ebc24f98.ipynb",
+    "source_notebook_sha256": "ebc24f9835f87df7b180bc0df3c66dd42f0e656305c49b94062e94e1ceab4823",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 0,
+        "cell_sha256": "c2d2739a638da3ee03a8e9fb8a23b8bbcf9f28a0460152d1b8eed487b8a4b5ef",
+        "normalized_source_sha256": "c2d2739a638da3ee03a8e9fb8a23b8bbcf9f28a0460152d1b8eed487b8a4b5ef",
+        "symbols": [
+          "dataset",
+          "cnn",
+          "compile_model",
+          "evaluate",
+          "save_history",
+          "run_folder",
+          "baseline fit block"
+        ]
+      },
+      {
+        "cell_index_zero_based": 1,
+        "cell_sha256": "c5f56c702ee8ca0d9f77bd5e3047fad384da8118fe7b27749631a2052d5a2ccd",
+        "normalized_source_sha256": "c5f56c702ee8ca0d9f77bd5e3047fad384da8118fe7b27749631a2052d5a2ccd",
+        "symbols": [
+          "dataset",
+          "cnn",
+          "compile_model",
+          "evaluate",
+          "save_history",
+          "run_folder",
+          "baseline fit block"
+        ]
+      },
+      {
+        "cell_index_zero_based": 6,
+        "cell_sha256": "5947d1f15813a085e08c33c3d7bbfd730ec72e43fe39a07868908438280fb956",
+        "normalized_source_sha256": "5947d1f15813a085e08c33c3d7bbfd730ec72e43fe39a07868908438280fb956",
+        "symbols": [
+          "dataset",
+          "cnn",
+          "compile_model",
+          "evaluate",
+          "save_history",
+          "run_folder",
+          "baseline fit block"
+        ]
+      }
+    ],
+    "transformations": "Original batch=32 baseline functions/setup/fit block nested behind explicit args. Drive mount and absolute ROOT/OUT removed; CNN sanity gate path explicit. ResNet branch comes from Untitled10 cell 5. No training/inference run during extraction.",
+    "destination_sha256": "71b8223c772d94ff6eb29827e1b686fc42e285f0caf400950e8878a0a6136725"
+  },
+  {
+    "repository_path": "src/training/image_baselines.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/04_image_resnet50_baseline__878fcbd8.ipynb",
+    "source_notebook_sha256": "878fcbd83eb81382315581abfeb554bbe1e9d1165bf6d21822e7599edde6fbd7",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 5,
+        "cell_sha256": "58529210cf700ca527edb0afba1fcc41c010f67d42033227449404f197107e21",
+        "normalized_source_sha256": "58529210cf700ca527edb0afba1fcc41c010f67d42033227449404f197107e21",
+        "symbols": [
+          "ResNet50 baseline construction and fit"
+        ]
+      }
+    ],
+    "transformations": "Original frozen ImageNet ResNet50 branch retained with its original hyperparameters; explicit output roots. No model creation/loading occurs on import.",
+    "destination_sha256": "71b8223c772d94ff6eb29827e1b686fc42e285f0caf400950e8878a0a6136725"
+  },
+  {
+    "repository_path": "src/research/conversation/conversation_robustness.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "embedded script conversation_robustness.py"
+        ]
+      }
+    ],
+    "source_artifact": "../Fake_Profile_Detection_FYP/03_Source_Code/conversation/conversation_robustness.py",
+    "source_artifact_sha256": "0b1a2e51cd4119ea712c2d7d4db411e49db0d9da4664dee995cfab22ec2cb2e4",
+    "relation": "exact embedded-script literal match",
+    "transformations": "Historical Phase 2 source unchanged; kept as reference, not import-safe replacement.",
+    "destination_sha256": "0b1a2e51cd4119ea712c2d7d4db411e49db0d9da4664dee995cfab22ec2cb2e4"
+  },
+  {
+    "repository_path": "src/research/image/image_tasks.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/06_08_image_ablations_and_ensemble__8938dde7.ipynb",
+    "source_notebook_sha256": "8938dde7f0324e8574c615812bc5d6927080f97ab63e70b49cabe5c31a270e9e",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 1,
+        "cell_sha256": "ffabb2e2657cf46ed291455ae81fd134249112f9458bfda220d620d31260081a",
+        "symbols": [
+          "embedded script image_tasks.py"
+        ]
+      },
+      {
+        "cell_index_zero_based": 7,
+        "cell_sha256": "ffabb2e2657cf46ed291455ae81fd134249112f9458bfda220d620d31260081a",
+        "symbols": [
+          "embedded script image_tasks.py"
+        ]
+      },
+      {
+        "cell_index_zero_based": 10,
+        "cell_sha256": "ffabb2e2657cf46ed291455ae81fd134249112f9458bfda220d620d31260081a",
+        "symbols": [
+          "embedded script image_tasks.py"
+        ]
+      }
+    ],
+    "source_artifact": "../Fake_Profile_Detection_FYP/03_Source_Code/image/image_tasks.py",
+    "source_artifact_sha256": "88f783d3939236fda4f7edd64a9c564e05a55b0a4fd1d4460b610eff85601c5b",
+    "relation": "exact embedded-script literal match",
+    "transformations": "Historical Phase 2 source unchanged; kept as reference, not import-safe replacement.",
+    "destination_sha256": "88f783d3939236fda4f7edd64a9c564e05a55b0a4fd1d4460b610eff85601c5b"
+  },
+  {
+    "repository_path": "src/research/image/task05c_automated_analysis.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Image/05C_image_automated_error_analysis__104a0b3b.ipynb",
+    "source_notebook_sha256": "104a0b3bac18098ca2f900077d0772ddd19cc98b86eee012181f2cafb3b74353",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 2,
+        "cell_sha256": "04cfa13eaa7c5c86e67169ef02142c8785f3148ec143ecf23e00535efb79e696",
+        "symbols": [
+          "embedded script task05c_automated_analysis.py"
+        ]
+      }
+    ],
+    "source_artifact": "../Fake_Profile_Detection_FYP/03_Source_Code/image/task05c_automated_analysis.py",
+    "source_artifact_sha256": "3a1bda3f39c4469813ac95be01238cba9da60113c5b9e4da1e2b8d7deb3e525d",
+    "relation": "exact embedded-script literal match",
+    "transformations": "Historical Phase 2 source unchanged; kept as reference, not import-safe replacement.",
+    "destination_sha256": "3a1bda3f39c4469813ac95be01238cba9da60113c5b9e4da1e2b8d7deb3e525d"
+  },
+  {
+    "repository_path": "src/research/conversation/parsing_and_metrics.py",
+    "source_notebook": "../Fake_Profile_Detection_FYP/02_Notebooks/Conversation/T04_T13_SMS_and_Conversation_Executed.ipynb",
+    "source_notebook_sha256": "57044a162b70bf596539a9d5ed972c16f289aa3b1e7ddec4aa000526d29e8f58",
+    "source_cells": [
+      {
+        "cell_index_zero_based": 72,
+        "cell_sha256": "7a8d20e46307ee6ccf1c89258bb45cecbb547aacefa69ce81907f5f09114a2d7",
+        "symbols": [
+          "SCRIPTS[conversation_tasks.py]: norm, parse, metrics"
+        ]
+      }
+    ],
+    "transformations": "Phase 2 literal reusable functions unchanged; legacy eager sklearn import retained as historical reference.",
+    "destination_sha256": "58c71a02f67e684479b8e2b370153a600001b3d9ee7048d4fd88b93373d7f60f"
+  }
+]

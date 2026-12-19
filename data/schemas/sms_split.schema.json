@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "SMS frozen row; parsed numeric label",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "generator": {
+      "type": "string"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "label": {
+      "enum": [
+        0,
+        1
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "text",
+    "generator",
+    "group_id",
+    "label"
+  ]
+}

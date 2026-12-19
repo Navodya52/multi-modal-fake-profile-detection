@@ -1,0 +1,7 @@
+# Recorded Task 05C versions, separate from image training; compatibility untested.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+opencv-python==4.14.0
+Pillow  # version unknown
+matplotlib  # version unknown

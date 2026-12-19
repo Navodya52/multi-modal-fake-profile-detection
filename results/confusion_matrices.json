@@ -1,0 +1,54 @@
+{
+  "image_reserved_test": {
+    "labels": [
+      "Real",
+      "Fake"
+    ],
+    "counts": [
+      [
+        99,
+        63
+      ],
+      [
+        63,
+        81
+      ]
+    ],
+    "source": "figures/image_reserved_test_confusion.png"
+  },
+  "conversation_reserved_test": {
+    "labels": [
+      "Genuine",
+      "Romance_Scam"
+    ],
+    "counts": [
+      [
+        83,
+        1
+      ],
+      [
+        0,
+        87
+      ]
+    ],
+    "source": "conversation/selected_reserved_test_metrics.json"
+  },
+  "sms_reserved_test": {
+    "labels": [
+      "ham",
+      "spam"
+    ],
+    "counts": [
+      [
+        653,
+        1
+      ],
+      [
+        6,
+        74
+      ]
+    ],
+    "source": "figures/sms_distilbert_reserved_test_confusion.png"
+  },
+  "orientation": "rows=true class, columns=predicted class; image/SMS values transcribed from reviewed saved plots; no record-level inference"
+}

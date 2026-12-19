@@ -1,0 +1,6 @@
+# Later conversation/notebook pins; not a verified complete training environment.
+-r text-classical-recorded.txt
+transformers==4.48.3
+accelerate==1.3.0
+torch  # version for the later conversation run not established
+datasets  # version unknown

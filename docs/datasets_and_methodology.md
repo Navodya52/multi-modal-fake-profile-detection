@@ -1,0 +1,9 @@
+# Methodology and dataset documentation
+
+Image data: 2,041 face images, labels Real=0/Fake=1. Group-aware train/validation/test: 1,429/306/306. Class counts: training 757 Real/672 Fake; validation and test each 162/144. GroupShuffleSplit, class-target scoring, recorded seeds 42/43. Audited known groups and image hashes have zero cross-split overlap. Original image archive/source license and unknown identity relationships remain unresolved. Image manipulation classification does not establish dating-account fraud.
+
+Synthetic conversations: 1,200 rows, 600 Genuine/600 Romance_Scam, from a 1,000-row generated batch and 200-row pilot. Providers: ChatGPT, Claude, DeepSeek and Gemini. Frozen split: 856 training (428/428), 173 validation (88/85), 171 test (84/87). The 710-row approximately provider-balanced subset (355/355) uses training rows only. Twenty-one behavioral features supplement the text pipeline. Frozen v3 retains original synthetic labels under a researcher policy pending supervisor review; v2 is provisional history. Known groups, canonical IDs and normalized texts have zero cross-split overlap, but heuristic grouping does not establish scenario independence. Missing prompts/provenance, provider artifacts and structure shortcuts remain limitations.
+
+SMS: 5,127 messages, 4,497 ham/630 spam. Split 3,666/727/734; real-message spam benchmark as represented in the research notebooks, with original provenance/license requiring confirmation. It is not a romance-conversation or multimodal dataset.
+
+Select on validation, freeze preprocessing/class order/threshold/artifact hashes, and preserve reserved-test outputs. All recorded final thresholds are 0.5. T11 generator holdout refits only behavioral/TF-IDF baselines on development data; it is not external validation. Explanations are exploratory. No paired image+conversation case dataset, case-level labels, calibrated fusion study, real-platform trial or supported multimodal accuracy exists.

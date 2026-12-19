@@ -1,0 +1,1 @@
+Only verified saved aggregate metrics/comparison tables are included. No raw predictions, IDs, images or private conversation samples. Validation, reserved-test and development robustness outputs are separated by filenames/directories. These files were transcribed from audited evidence; no test was rerun.

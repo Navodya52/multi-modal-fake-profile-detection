@@ -1,0 +1,1 @@
+Configurations document recorded research choices and relative private artifacts. They are metadata, not working deployment adapters. No credentials, model binaries or user account paths are included.

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "Frozen v3 conversation train/validation/test row; CSV types must be parsed first",
+  "properties": {
+    "conversation_id": {
+      "type": "string"
+    },
+    "source_model": {
+      "enum": [
+        "ChatGPT",
+        "Claude",
+        "DeepSeek",
+        "Gemini"
+      ]
+    },
+    "label": {
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "conversation_text": {
+      "type": "string"
+    },
+    "original_id": {
+      "type": "string"
+    },
+    "source_batch": {
+      "type": "string"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "turn_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "id": {
+      "type": "string"
+    },
+    "generator": {
+      "enum": [
+        "ChatGPT",
+        "Claude",
+        "DeepSeek",
+        "Gemini"
+      ]
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test"
+      ]
+    }
+  },
+  "required": [
+    "conversation_id",
+    "source_model",
+    "label",
+    "conversation_text",
+    "original_id",
+    "source_batch",
+    "group_id",
+    "text",
+    "turn_count",
+    "id",
+    "generator",
+    "split"
+  ]
+}
